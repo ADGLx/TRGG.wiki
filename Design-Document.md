@@ -68,4 +68,6 @@ Gold can only be used to buy items at the safe-hubs, all items should be craftea
 * Network Requirements: N/A.
 ## Game Art:
 * TBD.
+
+
 [_Outline Source_](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=15&ved=2ahUKEwi865mKybTjAhVPQ80KHYh2A2UQFjAOegQIBhAC&url=http%3A%2F%2Fwwwx.cs.unc.edu%2FCourses%2Fcomp585-s11%2F585GameDesignDocumentTemplate.docx&usg=AOvVaw1lEP2OfqrzfhE3KKYzw0FD)
