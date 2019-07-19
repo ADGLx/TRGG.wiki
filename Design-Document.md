@@ -45,26 +45,27 @@ Fighting, crafting, fishing (TBD).
 Turn-based, it consists of basic attacks and special abilties.
 * **Economy**:
 Gold can only be used to buy items at the safe-hubs, all items should be crafteable.
-* **Screen Flow**: Main Menu <> New Game
+* **Screen Flow**: [Screen Flow Diagram](https://github.com/ADGLx/TRGG/wiki/Screen-Flow)
 ## Story, Setting and Character
-* Story and Narrative:
-* Game World:
-* Characters:
-## Levels
-* 
+* Story and Narrative: TBD.
+* Characters: Randomly generated characters.
+## Game World 
+* Forest
+* Snow Forest
+* Desert
 ## Interface
-* Visual Interface:
-* Control System:
-* Audio:
-* Help System:
+* Visual Interface: Basic HUD, TBD.
+* Control System: Mouse and keyboard.
+* Audio:TBD.
+* Help System: N/A.
 ## Artificial Intelligence
-* Enemy AI:
-* Friendly AI:
-* Support AI:
+* Enemy AI: Multiple types of aliens that attack are hostile toward the player and each other.
+* Friendly AI: Human Astronauts that populate the strange world and live pacefully. 
+* Support AI: Only Path finding so far.
 ## Technical
-* Target Hardware:
-* Development Hardware and Software:
-* Network Requirements:
+* Target Hardware: N/A.
+* Development Software: Unity as the game engine.
+* Network Requirements: N/A.
 ## Game Art:
-
+* TBD.
 [_Outline Source_](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=15&ved=2ahUKEwi865mKybTjAhVPQ80KHYh2A2UQFjAOegQIBhAC&url=http%3A%2F%2Fwwwx.cs.unc.edu%2FCourses%2Fcomp585-s11%2F585GameDesignDocumentTemplate.docx&usg=AOvVaw1lEP2OfqrzfhE3KKYzw0FD)
