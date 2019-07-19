@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/ADGLx/TRGG/master/Docs/TRGG%20Screen%20Flow%20Diagram.png)
