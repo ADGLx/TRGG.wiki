@@ -4,6 +4,7 @@
 - [ ] Combat System
 - [ ] Basic Inventory
 - [ ] Basic Crafting (To escape the planet)
+- [ ] Save-Load
 
 ***
 ## To Do (Not Necessary)
